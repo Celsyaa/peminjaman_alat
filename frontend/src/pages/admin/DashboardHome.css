@@ -1,0 +1,43 @@
+.riwayat {
+  margin-top: 40px;
+}
+
+.riwayat h2 {
+  margin-bottom: 15px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+}
+
+th {
+  background: #f4f6f8;
+}
+
+.status {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: capitalize;
+}
+
+.status.dipinjam {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.status.dikembalikan {
+  background: #d4edda;
+  color: #155724;
+}

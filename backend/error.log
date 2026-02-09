@@ -1,0 +1,13 @@
+Code: ECONNREFUSED
+Message: connect ECONNREFUSED 127.0.0.1:3306
+Stack: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at Object.createConnectionPromise [as createConnection] (C:\Users\user\Documents\peminjaman_acell\backend\node_modules\mysql2\promise.js:19:31)
+    at C:\Users\user\Documents\peminjaman_acell\backend\test_db.js:7:40
+    at Object.<anonymous> (C:\Users\user\Documents\peminjaman_acell\backend\test_db.js:20:3)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)

@@ -1,0 +1,38 @@
+.sidebar {
+  width: 220px;
+  background: #1e293b;
+  color: white;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar ul li {
+  background: #334155;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+.sidebar ul li a {
+  color: white;
+  text-decoration: none;
+  display: block;
+}
+
+.sidebar ul li:hover {
+  background: #475569;
+}
+
+.sidebar .logout {
+  background: #dc2626;
+  cursor: pointer;
+}
